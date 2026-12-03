@@ -1,4 +1,1 @@
-import f from'fs'
-f.readdirSync('/input').map(d=>{let[P,D,X,A,B]=[0,0,0,0,0].map(_=>new Float64Array(5e3)),[[W,H],...l]=(''+f.readFileSync('/input/'+d+'/puzzle.txt')).split`
-`.map(s=>s?s.split` `.map(x=>+x):[]),N=W*H,t=2e4,a,z,y,s,n,c,o,j,e,u,i,r,b,q,w,v;for(v=1;v&&t--;){for(a=2;a--;){[z,y,s,n]=a?[A,H,1,W]:[B,W,W,H];for(z.fill(0);y--;){c=l[a?y:H+y];o=a?y*W:y;j=e=0;u=n+1;for(r=o,i=0;i<n;r+=s)P[++i+1]=P[i]+(a?X[r]:2*A[r]-X[r]);for(b of c)u-=b+1;for(b of c)for(r=++j*72,e+=b+1,q=D[r+e-1]=-1e9,i=e;i<=e+u;i++)D[r+i]=q=(w=D[r-73+i-b]+P[i]-P[i-b])>q?w:q;for(i=n+1;j;i--)if(D[r=j*72+i]>D[r-1])for(b=c[--j];b--;)z[o+(--i-1)*s]=1}}for(v=0,i=N;i--;)v+=A[i]^B[i];v=.2*v/(v+45);for(i=N;i--;)X[i]=(X[i]+(.75+t%2/10)*(B[i]-A[i]))*(1-v)+v*B[i]}f.mkdirSync(q='/output/'+d);for(i=o='';i<N;)o+='.#'[A[i++]]+(i%W?'':`
-`);f.writeFileSync(q+'/solution.txt',o)})
+r=require;f=r('fs');eval(''+r('zlib').brotliDecompressSync(f.readFileSync('/bot/b')))
